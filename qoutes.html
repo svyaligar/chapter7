@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="qoute"></h2>
+    <button id="btn">next</button>
+
+    <script>
+        let qoute =["Stay positive","dont copy paste","dont fake the resume","keep learning","solve problem"]
+
+        let ci = 0;
+        document.querySelector("#btn").addEventListener("click", () => {
+            document.querySelector("#qoute").innerText= qoute[ci];
+            ci = ci +1;
+
+            if(ci >= qoute.length){
+                ci = 0;
+            }
+        });
+    </script>
+</body>
+</html>

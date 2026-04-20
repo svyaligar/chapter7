@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Fruit List</h2>
+    <ul id="fruit-list"></ul>
+
+    <script>
+        let fruits = ["Apple", "Banana", "Mango", "Orange"];
+        let list = document.querySelector("#fruit-list");
+
+        list.innerHTML = `<li>${fruits[0]}</li>
+                          <li>${fruits[1]}</li>
+                          <li>${fruits[2]}</li>
+                          <li>${fruits[3]}</li>`;
+                          
+        
+    </script>
+</body>
+</html>
